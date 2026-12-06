@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лавка Чудес — онлайн магазин необычных подарков</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ===== ШАПКА ===== -->
+<header>
+    <div class="wrapper header-inner">
+        <h1 class="site-title">
+    <a href="#" onclick="showPage('home'); return false;">Лавка Чудес</a>
+</h1>
+        <div class="page-title" id="page-title"></div>
+        <div class="header-right">
+            <div class="logo">
+                <img src="https://github.com/MaxonUP/WEb-Diesign/blob/main/лого.png?raw=true" alt="Логотип Лавка Чудес">
+            </div>
+            <a href="#" class="basket" onclick="showPage('korzina'); return false;" aria-label="Корзина">
+                <img src="https://github.com/MaxonUP/WEb-Diesign/blob/main/Слой%201.png?raw=true" alt="Корзина">
+                <span class="basket-counter" id="cart-count">0</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- ===== МЕНЮ ===== -->
+<nav class="wrapper">
+    <ul class="menu">
+        <li><a href="#" onclick="showPage('podarki'); return false;">
+            <img class="chain chain-left" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            <img class="chain chain-right" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            Подарки</a></li>
+        <li><a href="#" onclick="showPage('podarki'); return false;">
+            <img class="chain chain-left" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            <img class="chain chain-right" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            Сувениры</a></li>
+        <li><a href="#" onclick="showPage('podarki'); return false;">
+            <img class="chain chain-left" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            <img class="chain chain-right" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            Наклейки</a></li>
+        <li><a href="#" onclick="showPage('podarki'); return false;">
+            <img class="chain chain-left" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            <img class="chain chain-right" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            Аксессуары</a></li>
+        <li><a href="#" onclick="showPage('podarki'); return false;">
+            <img class="chain chain-left" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            <img class="chain chain-right" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/цепь.png?raw=true" alt="">
+            Наборы</a></li>
+    </ul>
+</nav>
+
+<main class="wrapper">
+
+    <!-- ===== ЭКРАН 1: ГЛАВНАЯ ===== -->
+    <section class="page active" id="page-home">
+        <section class="popular">
+            <div class="popular-items">
+                <div class="product-card">
+                    <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/ночник.jpg?raw=true');">
+                        <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                    </div>
+                    <div class="product-info">Ночник уточка Duck<span class="price">1 090 ₽</span></div>
+                </div>
+                <div class="product-card">
+                    <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/квест-шкатулка.jpg?raw=true');">
+                        <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                    </div>
+                    <div class="product-info">Квест-шкатулка<span class="price">3 600 ₽</span></div>
+                </div>
+                <div class="product-card">
+                    <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/EiL1-nhWtFmf5dJsa6VtRWYz1xV9-4VMHoWE9unYiJuvRRRi22qMdBIs8hYy2v2Yq_uDWk3QekGHcDPeweONq-rn.jpg?raw=true');">
+                        <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                    </div>
+                    <div class="product-info">Шоколад &laquo;Спасибо за&nbsp;внимание&raquo;<span class="price">150 ₽</span></div>
+                </div>
+                <div class="product-card">
+                    <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/наушники.jpg?raw=true');">
+                        <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                    </div>
+                    <div class="product-info">Меховые наушники<span class="price">360 ₽</span></div>
+                </div>
+            </div>
+            <div class="popular-title">Популярное</div>
+        </section>
+
+        <section class="main-row">
+            <div class="welcome">
+                <p>
+                    Лавка Чудес &mdash; онлайн магазин необычных подарков,
+                    сувениров. Дарите, радуйте и удивляйте друзей и близких!
+                    <img src="https://github.com/MaxonUP/WEb-Diesign/blob/main/подарки.png?raw=true" alt="Подарки" class="gifts-img">
+                </p>
+            </div>
+            <aside class="promo">
+                <div class="promo-img-wrap">
+                    <img src="https://github.com/MaxonUP/WEb-Diesign/blob/main/открытки.png?raw=true" alt="Наклейки со скидкой">
+                    <div class="discount">-30%</div>
+                </div>
+                <div class="promo-title">Акция недели</div>
+            </aside>
+        </section>
+    </section>
+
+    <!-- ===== ЭКРАН 2: КАТАЛОГ ПОДАРКОВ ===== -->
+    <section class="page" id="page-podarki">
+        <section class="catalog">
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/Пивная%20кружка.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Пивная кружка Beer</div>
+                <button class="price-btn" onclick="addToCart('Пивная кружка Beer', 1490, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/Пивная%20кружка.jpg?raw=true')">1 490 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/Графин%20череп.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Графин череп 550мл</div>
+                <button class="price-btn" onclick="addToCart('Графин череп 550мл', 990, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/Графин%20череп.jpg?raw=true')">990 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/светильник%20фламинг.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Неоновый светильник Фламинго</div>
+                <button class="price-btn" onclick="addToCart('Неоновый светильник Фламинго', 890, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/светильник%20фламинг.jpg?raw=true')">890 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/магнитный%20конструткор%20Animag.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Магнитный конструктор Animag 1</div>
+                <button class="price-btn" onclick="addToCart('Магнитный конструктор Animag 1', 2150, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/магнитный%20конструткор%20Animag.jpg?raw=true')">2 150 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/Алмазный%20декантер%20на%20подставке.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Алмазный декантер на подставке</div>
+                <button class="price-btn" onclick="addToCart('Алмазный декантер на подставке', 3990, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/Алмазный%20декантер%20на%20подставке.jpg?raw=true')">3 990 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/ночник.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Ночник утка Duck</div>
+                <button class="price-btn" onclick="addToCart('Ночник утка Duck', 1090, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/ночник.jpg?raw=true')">1 090 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/квест-шкатулка.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Квест шкатулка кембриджский лабиринт</div>
+                <button class="price-btn" onclick="addToCart('Квест шкатулка кембриджский лабиринт', 3600, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/квест-шкатулка.jpg?raw=true')">3 600 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/органайзер.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Настольный органайзер Энштейн</div>
+                <button class="price-btn" onclick="addToCart('Настольный органайзер Эпштейн', 1490, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/органайзер.jpg?raw=true')">1 490 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/набор%20выживания.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Набор для выживания Vault Inc</div>
+                <button class="price-btn" onclick="addToCart('Набор для выживания Vault Inc', 2990, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/набор%20выживания.jpg?raw=true')">2 990 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/маска%20для%20сна.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Маска для сна Sоня плейстейшен</div>
+                <button class="price-btn" onclick="addToCart('Маска для сна Соня пейснейшен', 790, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/маска%20для%20сна.jpg?raw=true')">790 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/Копилка%20метллический%20сейф.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Копилка металлический сейф</div>
+                <button class="price-btn" onclick="addToCart('Копилка металлический сейф', 1990, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/Копилка%20метллический%20сейф.jpg?raw=true')">1 990 ₽</button>
+            </div>
+            <div class="catalog-item">
+                <div class="frame" style="background-image: url('https://github.com/MaxonUP/WEb-Diesign/blob/main/держатель%20для%20книг.jpg?raw=true');">
+                    <img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">
+                </div>
+                <div class="item-plank">Держатель для книг Hiden Cat</div>
+                <button class="price-btn" onclick="addToCart('Держатель для книг Hiden Cat', 2290, 'https://github.com/MaxonUP/WEb-Diesign/blob/main/держатель%20для%20книг.jpg?raw=true')">2 290 ₽</button>
+            </div>
+        </section>
+    </section>
+
+    <!-- ===== ЭКРАН 3: КОРЗИНА ===== -->
+    <section class="page" id="page-korzina">
+        <section class="cart-row">
+            <div class="cart-table-block">
+                <table class="cart-table">
+                    <thead>
+                        <tr><th>Наименование</th><th>Кол-во</th><th>Стоимость</th></tr>
+                    </thead>
+                    <tbody id="cart-body"></tbody>
+                </table>
+                <div class="cart-empty" id="cart-empty" style="display:none;">Корзина пуста</div>
+            </div>
+            <aside class="cart-side">
+                <div class="cart-side-list" id="cart-side-list"></div>
+                <div class="cart-total">Итого:&nbsp; <span id="cart-total">0 ₽</span></div>
+                <a href="#" class="wood-btn" id="checkout-btn" onclick="showPage('oformlenie'); return false;">Оформить заказ</a>
+            </aside>
+        </section>
+    </section>
+
+    <!-- ===== ЭКРАН 4: ОФОРМЛЕНИЕ ЗАКАЗА ===== -->
+    <section class="page" id="page-oformlenie">
+        <section class="cart-row">
+            <div class="order-form-block">
+                <form onsubmit="return false;">
+                    <label class="order-label" for="fio">Ф.И.О</label>
+                    <input class="order-input" type="text" id="fio">
+                    <label class="order-label" for="phone">Телефон</label>
+                    <input class="order-input" type="tel" id="phone">
+                    <label class="order-label" for="email">Почта</label>
+                    <input class="order-input" type="email" id="email">
+                    <p class="order-note">Выберите ПВЗ: Почта России; СДЭК; 5Post</p>
+                    <img class="order-map" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/карта.png?raw=true" alt="Карта пунктов выдачи">
+                    <label class="order-label" for="comment">Комментарий к заказу</label>
+                    <textarea class="order-input order-textarea" id="comment"></textarea>
+                </form>
+            </div>
+            <aside class="cart-side">
+                <div class="cart-side-list" id="cart-side-list-order"></div>
+                <div class="cart-total">Итого:&nbsp; <span id="cart-total-order">0 ₽</span></div>
+                <div class="payment-title">Способ оплаты</div>
+                <div class="payment-options">
+                    <label><input type="radio" name="pay" value="card" checked> Банковская карта</label>
+                    <label><input type="radio" name="pay" value="wallet"> Электронный кошелёк</label>
+                    <label><input type="radio" name="pay" value="sbp"> СБП</label>
+                </div>
+                <button class="wood-btn" onclick="confirmOrder()">Подтвердить заказ</button>
+            </aside>
+        </section>
+    </section>
+
+    <!-- ===== ЭКРАН 5: ПОДТВЕРЖДЕНИЕ ===== -->
+    <section class="page" id="page-podtverzhdenie">
+        <section class="confirm-block">
+            <p class="confirm-title">Ваш заказ <span id="confirm-no">№------</span> оформен.</p>
+            <p class="confirm-text">
+                Благодарим за заказ. На указанную почту отправлен чек с деталями
+                заказа и номер трека для отслеживания его статуса.
+            </p>
+            <a href="#" class="wood-btn confirm-btn" onclick="showPage('home'); return false;">Вернуться на главную</a>
+        </section>
+    </section>
+
+</main>
+
+<!-- ===== ПОДВАЛ ===== -->
+<footer>
+    <div class="wrapper footer-inner">
+        <div class="logo">
+            <img src="https://github.com/MaxonUP/WEb-Diesign/blob/main/лого.png?raw=true" alt="Логотип Лавка Чудес">
+        </div>
+        <div class="footer-contacts">
+            <div><a href="tel:88009999999">8 (800) 999-99-99</a></div>
+            <div><a href="mailto:lavka.cd@mail.ru">lavka.cd@mail.ru</a></div>
+        </div>
+    </div>
+</footer>
+
+<script>
+/* ===== Корзина «Лавка Чудес» ===== */
+
+const CART_KEY = 'lavka_cart';
+const ORDER_KEY = 'lavka_order_no';
+
+/* ===== Переключение экранов ===== */
+
+const PAGE_TITLES = {
+    home: '',
+    podarki: 'Подарки',
+    korzina: 'Корзина',
+    oformlenie: '',
+    podtverzhdenie: ''
+};
+
+function showPage(id) {
+    document.querySelectorAll('.page').forEach(function (p) {
+        p.classList.remove('active');
+    });
+    document.getElementById('page-' + id).classList.add('active');
+    document.getElementById('page-title').textContent = PAGE_TITLES[id] || '';
+
+    if (id === 'korzina' || id === 'oformlenie') renderCart();
+    if (id === 'oformlenie') initOrderNumber();
+    window.scrollTo(0, 0);
+}
+
+/* ===== Корзина ===== */
+
+function getCart() {
+    try { return JSON.parse(localStorage.getItem(CART_KEY)) || {}; }
+    catch { return {}; }
+}
+
+function saveCart(cart) {
+    localStorage.setItem(CART_KEY, JSON.stringify(cart));
+    updateCounter();
+}
+
+function formatPrice(n) {
+    return n.toLocaleString('ru-RU') + ' ₽';
+}
+
+function addToCart(name, price, img) {
+    const cart = getCart();
+    if (cart[name]) cart[name].qty += 1;
+    else cart[name] = { name: name, price: price, img: img, qty: 1 };
+    saveCart(cart);
+    alert('«' + name + '» добавлен в корзину');
+}
+
+function updateCounter() {
+    const el = document.getElementById('cart-count');
+    if (!el) return;
+    const total = Object.values(getCart()).reduce(function (s, i) { return s + i.qty; }, 0);
+    el.textContent = total;
+    el.style.display = total > 0 ? 'flex' : 'none';
+}
+
+function renderCart() {
+    const cart = getCart();
+    const items = Object.values(cart);
+    const body = document.getElementById('cart-body');
+    const side = document.getElementById('cart-side-list');
+    const sideOrder = document.getElementById('cart-side-list-order');
+    const totalEl = document.getElementById('cart-total');
+    const totalOrderEl = document.getElementById('cart-total-order');
+    const emptyEl = document.getElementById('cart-empty');
+    if (!body) return;
+
+    body.innerHTML = '';
+    if (side) side.innerHTML = '';
+    if (sideOrder) sideOrder.innerHTML = '';
+    let total = 0;
+
+    items.forEach(function (item) {
+        total += item.price * item.qty;
+
+        const tr = document.createElement('tr');
+        tr.innerHTML =
+            '<td><div class="cart-item-cell">' +
+                '<div class="cart-item-frame" style="background-image: url(\'' + item.img + '\');">' +
+                    '<img class="frame-overlay" src="https://github.com/MaxonUP/WEb-Diesign/blob/main/рамка%20товара.png?raw=true" alt="">' +
+                '</div>' +
+                '<span>' + item.name + '</span>' +
+            '</div></td>' +
+            '<td>' + item.qty + ' шт</td>' +
+            '<td>' + formatPrice(item.price * item.qty) + '</td>';
+        body.appendChild(tr);
+
+        [side, sideOrder].forEach(function (container) {
+            if (!container) return;
+            const div = document.createElement('div');
+            div.className = 'side-item';
+            div.innerHTML = '<span>' + item.name + ' x' + item.qty + '</span>' +
+                            '<span class="side-price">' + formatPrice(item.price * item.qty) + '</span>';
+            container.appendChild(div);
+        });
+    });
+
+    if (totalEl) totalEl.textContent = formatPrice(total);
+    if (totalOrderEl) totalOrderEl.textContent = formatPrice(total);
+    if (emptyEl) emptyEl.style.display = items.length ? 'none' : 'block';
+
+    const btn = document.getElementById('checkout-btn');
+    if (btn) btn.style.display = items.length ? 'block' : 'none';
+}
+
+/* ===== Номер заказа ===== */
+
+function initOrderNumber() {
+    if (!localStorage.getItem(ORDER_KEY)) {
+        localStorage.setItem(ORDER_KEY, String(Math.floor(100000 + Math.random() * 900000)));
+    }
+    const el = document.getElementById('page-title');
+    if (el) el.textContent = 'Заказ №' + localStorage.getItem(ORDER_KEY);
+}
+
+/* ===== Подтверждение заказа ===== */
+
+function confirmOrder() {
+    const num = localStorage.getItem(ORDER_KEY) || '------';
+    localStorage.setItem('lavka_confirmed_no', num);
+    localStorage.removeItem(CART_KEY);
+    localStorage.removeItem(ORDER_KEY);
+    updateCounter();
+    document.getElementById('confirm-no').textContent = '№' + num;
+    showPage('podtverzhdenie');
+}
+
+/* ===== Инициализация ===== */
+
+document.addEventListener('DOMContentLoaded', function () {
+    updateCounter();
+    showPage('home');
+});
+</script>
+
+</body>
+</html>
